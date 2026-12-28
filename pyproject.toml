@@ -1,0 +1,21 @@
+[project]
+name = "m01-l02"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "VadimAnciferov", email = "vadim.anc@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.76.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+m01-l02 = "m01_l02:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

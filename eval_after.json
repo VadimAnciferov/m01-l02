@@ -1,0 +1,210 @@
+{
+  "accuracy": {
+    "category": 1.0,
+    "priority": 1.0,
+    "language": 1.0,
+    "tracking_number": 1.0
+  },
+  "rows": [
+    {
+      "n": 1,
+      "text": "Добрый день. Подскажите, пожалуйста, где сейчас отправление KZ-61204? Отправляли из Алматы в Астану в понедельник, хочу понимать, когда ждать.",
+      "expected": {
+        "category": "status",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": "KZ-61204"
+      },
+      "got": {
+        "category": "status",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": "KZ-61204",
+        "city_from": "Алматы",
+        "city_to": "Астана",
+        "summary": "Клиент спрашивает о текущем статусе отправления KZ-61204 из Алматы в Астану и сроке доставки."
+      },
+      "errors": []
+    },
+    {
+      "n": 2,
+      "text": "Сәлеметсіз бе! KZ-70315 жүгім Шымкентке әлі жеткен жоқ, ал ол ертең таңертең көрмеге керек. Қайда екенін айтыңызшы, өте шұғыл!",
+      "expected": {
+        "category": "status",
+        "priority": "high",
+        "language": "kk",
+        "tracking_number": "KZ-70315"
+      },
+      "got": {
+        "category": "status",
+        "priority": "high",
+        "language": "kk",
+        "tracking_number": "KZ-70315",
+        "city_from": null,
+        "city_to": "Шымкент",
+        "summary": "Клиент срочно спрашивает, где находится отправление KZ-70315, которое ещё не прибыло в Шымкент и нужно завтра утром для выставки."
+      },
+      "errors": []
+    },
+    {
+      "n": 3,
+      "text": "Қайырлы күн! Астанадан Алматыға 25 кг қорап жіберу қанша тұрады және неше күнде жетеді?",
+      "expected": {
+        "category": "tariff",
+        "priority": "normal",
+        "language": "kk",
+        "tracking_number": null
+      },
+      "got": {
+        "category": "tariff",
+        "priority": "normal",
+        "language": "kk",
+        "tracking_number": null,
+        "city_from": "Астана",
+        "city_to": "Алматы",
+        "summary": "Клиент спрашивает стоимость и срок доставки коробки весом 25 кг из Астаны в Алматы."
+      },
+      "errors": []
+    },
+    {
+      "n": 4,
+      "text": "Hello, shipment KZ-52290 from Shymkent to Astana was delivered yesterday, but two boxes out of five are missing. Please investigate and refund the lost goods.",
+      "expected": {
+        "category": "claim",
+        "priority": "high",
+        "language": "en",
+        "tracking_number": "KZ-52290"
+      },
+      "got": {
+        "category": "claim",
+        "priority": "high",
+        "language": "en",
+        "tracking_number": "KZ-52290",
+        "city_from": "Shymkent",
+        "city_to": "Astana",
+        "summary": "Клиент сообщает, что из пяти коробок в отправлении KZ-52290 доставлены только три, и просит расследовать недостачу и возместить стоимость утраченных товаров."
+      },
+      "errors": []
+    },
+    {
+      "n": 5,
+      "text": "Получили груз KZ-43018 в Алматы: коробка промокла, товар внутри испорчен. Требую возмещения ущерба, фотографии приложу.",
+      "expected": {
+        "category": "claim",
+        "priority": "high",
+        "language": "ru",
+        "tracking_number": "KZ-43018"
+      },
+      "got": {
+        "category": "claim",
+        "priority": "high",
+        "language": "ru",
+        "tracking_number": "KZ-43018",
+        "city_from": null,
+        "city_to": null,
+        "summary": "Клиент сообщает, что груз KZ-43018 получен в Алматы с промокшей коробкой и испорченным товаром внутри, и требует возмещения ущерба."
+      },
+      "errors": []
+    },
+    {
+      "n": 6,
+      "text": "Здравствуйте, мы интернет-магазин из Астаны, отправляем около 300 посылок в месяц. Хотим заключить с вами договор, пришлите, пожалуйста, условия.",
+      "expected": {
+        "category": "new_client",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": null
+      },
+      "got": {
+        "category": "new_client",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": null,
+        "city_from": "Астана",
+        "city_to": null,
+        "summary": "Интернет-магазин из Астаны отправляет около 300 посылок в месяц и просит прислать условия заключения договора."
+      },
+      "errors": []
+    },
+    {
+      "n": 7,
+      "text": "Сәлем! Өткен аптадағы жеткізу үшін рақмет, бәрі уақытында келді. Курьеріңіз өте сыпайы болды.",
+      "expected": {
+        "category": "other",
+        "priority": "low",
+        "language": "kk",
+        "tracking_number": null
+      },
+      "got": {
+        "category": "other",
+        "priority": "low",
+        "language": "kk",
+        "tracking_number": null,
+        "city_from": null,
+        "city_to": null,
+        "summary": "Клиент благодарит за доставку, которая прибыла вовремя, и отмечает вежливость курьера."
+      },
+      "errors": []
+    },
+    {
+      "n": 8,
+      "text": "Заказ в магазине №884512, трек Qoima KZ-66431. Статус не обновляется с пятницы, посылка едет из Алматы в Шымкент. Что с ней?",
+      "expected": {
+        "category": "status",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": "KZ-66431"
+      },
+      "got": {
+        "category": "status",
+        "priority": "normal",
+        "language": "ru",
+        "tracking_number": "KZ-66431",
+        "city_from": "Алматы",
+        "city_to": "Шымкент",
+        "summary": "Клиент спрашивает о статусе отправления KZ-66431, который не обновляется с пятницы."
+      },
+      "errors": []
+    },
+    {
+      "n": 9,
+      "text": "Hi, how long does delivery from Almaty to Astana take and what is the price for a 4 kg parcel? Thanks.",
+      "expected": {
+        "category": "tariff",
+        "priority": "normal",
+        "language": "en",
+        "tracking_number": null
+      },
+      "got": {
+        "category": "tariff",
+        "priority": "normal",
+        "language": "en",
+        "tracking_number": null,
+        "city_from": "Almaty",
+        "city_to": "Astana",
+        "summary": "Клиент спрашивает о сроках доставки из Алматы в Астану и цене отправки посылки весом 4 кг."
+      },
+      "errors": []
+    },
+    {
+      "n": 10,
+      "text": "KZ-39007 жүгім Астанадағы қоймаға келді, бірақ оны басқа адам алып кетеді. Сенімхат керек пе, әлде жеке куәлік жеткілікті ме?",
+      "expected": {
+        "category": "other",
+        "priority": "low",
+        "language": "kk",
+        "tracking_number": "KZ-39007"
+      },
+      "got": {
+        "category": "other",
+        "priority": "low",
+        "language": "kk",
+        "tracking_number": "KZ-39007",
+        "city_from": null,
+        "city_to": "Астана",
+        "summary": "Клиент спрашивает, нужна ли доверенность или достаточно удостоверения личности, чтобы другой человек забрал груз на складе в Астане."
+      },
+      "errors": []
+    }
+  ]
+}
